@@ -2,10 +2,7 @@ import React, { useState } from "react";
 import { FaAngleDown } from "react-icons/fa";
 import { FaChevronDown, FaChevronUp } from "react-icons/fa";
 
-import emailjs from "emailjs-com";
-
-
-
+import emailjs from '@emailjs/browser';
 
 function Contact() {
   const sendEmail = (e) => {

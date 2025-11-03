@@ -97,7 +97,7 @@ const CourseGrid = () => {
   Lessons: ${course.lessons}
   Students: ${course.students}
   Rating: ${course.rating} ${course.reviews}
-  Price: $${course.price}
+  Price: $₹{course.price}
 
 Please share more details about this course.`;
 

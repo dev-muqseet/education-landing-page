@@ -7,35 +7,35 @@ function Courses() {
       <div className="max-w-7xl m-auto  border-t border-neutral-800 "> 
         <div className="text-center mt-30">
             <span className='font-medium'>Our Misson</span>
-            <h1 className='text-5xl font-semibold'>Democratizing education for all</h1>
-            <p className='max-w-230 text-[#a3a3a3] text-[20px]  m-auto mt-5'>We believe that everyone deserves access to high-quality education. Our mission is to empower individuals to achieve their personal and professional goals through accessible, affordable, and engaging online learning experiences.</p>
+            <h1 className='text-4xl m-1 lg:m-0 lg:text-5xl font-semibold'>Democratizing education for all</h1>
+            <p className='max-w-230 text-[#a3a3a3] text-[18px] lg:text-[20px]  m-auto mt-6'>We believe that everyone deserves access to high-quality education. Our mission is to empower individuals to achieve their personal and professional goals through accessible, affordable, and engaging online learning experiences.</p>
           </div>
       </div>
 
       <div className="grid grid-cols-2 lg:grid-cols-4 mt-20 gap-10 max-w-7xl m-auto sm:p-5  ">
 
-          <div className="box border border-neutral-700 w- rounded-lg p-7 text-center">
+          <div className="box border border-neutral-700 w- rounded-lg flex flex-col justify-center p-7 px-4 gap-y-1 text-center">
             <p className='text-[#a3a3a3]'>Student</p>
-            <h2 className='text-4xl font-semibold'>100,000+</h2>
+            <h2 className='text-3xl lg:text-4xl font-semibold'>100,000+</h2>
           </div>
 
-          <div className="box border border-neutral-700 w- rounded-lg p-7 text-center">
+          <div className="box border border-neutral-700 w- rounded-lg flex flex-col justify-center gap-y-1 text-center">
             <p className='text-[#a3a3a3]'>Courses</p>
             <h2 className='text-4xl font-semibold'>250+</h2>
           </div>
 
-          <div className="box border border-neutral-700 w- rounded-lg p-7 text-center">
+          <div className="box border border-neutral-700 w- rounded-lg flex flex-col justify-center p-7 gap-y-1 text-center">
             <p className='text-[#a3a3a3]'>Instructors</p>
             <h2 className='text-4xl font-semibold'>150+</h2>
           </div>
 
-          <div className="box border border-neutral-700 w- rounded-lg p-7 text-center">
+          <div className="box border border-neutral-700 w- rounded-lg flex flex-col justify-center gap-y-1  text-center">
             <p className='text-[#a3a3a3]'>Countries</p>
             <h2 className='text-4xl font-semibold'>180+</h2>
           </div>
         </div>
 
-        <div className="our-story mt-20 grid lg:grid-cols-2 gap-10 justify-items-center items-center max-w-7xl m-auto p-5">
+        <div className="our-story mt-20 grid lg:grid-cols-2 gap-10 justify-items-center items-center max-w-7xl m-auto p-2">
 
           <div className="mt-25 ">
             <h1 className='text-4xl font-bold'>Our Story</h1>
@@ -46,18 +46,18 @@ function Courses() {
           </div>
 
           <div className="img">
-            <img src="img1.jpg" className='mt-15 rounded-lg lg:w-140 lg:h-95 items-center' />
+            <img src="img1.jpg" className='mt-7 rounded-lg lg:w-140 lg:h-95 items-center' />
           </div>
         </div>
 
 
-        <div className="our-value mt-30">
-          <div className="px-15 py-5 text-center">
+        <div className="our-value mt-30 p-1">
+          <div className="text-center">
             <h1 className='text-4xl font-bold'>Our Values </h1>
             <p className='text-[#a3a3a3] text-[20px] mt-3'>The principles that guide everything we do.</p>
           </div>
 
-          <div className="boxes mt-5 grid sm:grid-cols-2 lg:grid-cols-3 max-w-7xl m-auto justify-items-center p-5 gap-10">
+          <div className="boxes mt-5 grid sm:grid-cols-2 lg:grid-cols-3 max-w-7xl m-auto justify-items-center  gap-10">
             <div className="box border border-neutral-800 p-6 rounded-lg">
               <p className='mb-5 mt-2'>
                 <svg
@@ -83,7 +83,7 @@ function Courses() {
               <p className='mt-3 text-[#a3a3a3] '>Every decision we make prioritizes the learning experience and success of our students.</p>
             </div>
 
-            <div className="box border border-neutral-800  p-6  rounded-lg">
+            <div className="box border border-neutral-800 p-6 rounded-lg">
               <p className='mb-5 mt-2'>
                 <svg
                   xmlns="http://www.w3.org/2000/svg"

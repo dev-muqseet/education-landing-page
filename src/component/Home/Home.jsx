@@ -127,9 +127,9 @@ function Home() {
           </div>
         </div>
 
-        <div className="courses mt-40 bg-[#0a0a0a] p-8 lg:p-5 w-full overflow-hidden border-t border-neutral-800  ">
+        <div className="courses mt-40 bg-[#0a0a0a] p-4 lg:p-3 w-full overflow-hidden border-t border-neutral-800  ">
           <div className='mt-15 max-w-7xl m-auto'>
-            <h1 className='text-5xl font-bold'>Featured Courses</h1>
+            <h1 className='text-[30px] lg:text-[40px] font-bold '>Featured Courses</h1>
             <p className='mt-5 text-[20px] text-[#a3a3a3]'>Start learning from our most popular courses today.</p>
 
 
@@ -283,14 +283,14 @@ function Home() {
           </div>
         </div>
 
-        <div className="mt-15 px-10 ms:px-25 lg:p-10">
+        <div className="mt-15 px-6 ms:px-25 ">
           <div className="mt-20 text-start lg:text-center">
             <p className='text-[18px] font-bold'>Learn Smarter</p>
             <h1 className='text-4xl font-bold mb-5'>Everything you need to succeed</h1>
             <p className='text-[21px] text-[#a3a3a3]  lg:max-w-190 m-auto'>We've designed our platform to provide a seamless and effective learning experience.</p>
           </div>
 
-          <div className="gap-10 mt-30 max-w-7xl m-auto grid grid-cols-1 lg:grid-cols-3">
+          <div className="gap-10 mt-20 max-w-7xl m-auto grid grid-cols-1 lg:grid-cols-3">
             <div className="">
               <h1 className='text-[20px] font-bold'>Expert Instructors</h1>
               <p className='mt-5 mb-5 text-[18px] text-[#a3a3a3] max-w-150 lg:max-w-120'>Learn from the best. Our instructors are industry leaders with years of practical experience and a passion for teaching.</p>
@@ -363,10 +363,10 @@ function Home() {
           </div>
         </div>
 
-        <div className="learning bg-[#0a0a0a] mt-25 border-t border-neutral-800 p-8 pb-30 ">
+        <div className="learning bg-[#0a0a0a] mt-25 border-t border-neutral-800 p-4 pb-30 ">
           <div className="learning pt-30 max-w-7xl m-auto">
-            <h1 className='text-4xl font-semibold '>Choose Your Learning Path</h1>
-            <p className='mt-3 text-[20px] max-w-160 text-[#a3a3a3]'>Structured courses designed to take you from beginner to expert in your chosen field.</p>
+            <h1 className='text-3xl lg:text-4xl font-semibold '>Choose Your Learning Path</h1>
+            <p className='mt-3 text-[19px] max-w-160 text-[#a3a3a3]'>Structured courses designed to take you from beginner to expert in your chosen field.</p>
 
             <div className="grid sm:grid-cols-1 lg:grid-cols-2 gap-5">
               <div className="boxes bg-[#0a0a0a]  rounded-lg border border-neutral-800 hover:border-neutral-700 transition duration-200 ease-in-out mt-4  p-10">
@@ -731,16 +731,15 @@ function Home() {
           </div>
         </div>
 
-        <div className="border-t-1 border-neutral-800 mt-35 p-7 ">
+        <div className="border-t-1 border-neutral-800 mt-35 p-2 ">
           <div className=" mt-25 pb-15 max-w-7xl bg-[#0a0a0a] m-auto text-center realtive overflow-hidden border border-neutral-800 rounded-2xl">
             <div className=" p-12 ">
-              <h1 className='text-4xl font-bold'>
-                Start learning today</h1>
-              <p className='mt-7 text-[18px] text-[#b8b6b6] font-medium max-w-140 m-auto'>Join over 100,000 students learning new skills and advancing their careers with EDUX.</p>
+              <h1 className='text-3xl lg:text-4xl font-bold'> Start learning today</h1>
+              <p className='mt-7 text-[17px] lg:text-[18px] text-[#b8b6b6] font-medium max-w-140 m-auto'>Join over 100,000 students learning new skills and advancing their careers with EDUX.</p>
             </div>
 
             <div className="btn flex justify-center gap-10 items-center">
-              <a href="#contact" className='font-bold px-4 py-2 sm:px-5 sm:py-2 lg:px-8 lg:py-3 text-[11px] sm:text-[13px] lg:text-[14px]  rounded-lg bg-white text-black hover:bg-gray-200 flex items-center gap-2'>
+              <a href="#contact" className='font-bold px-4 py-3 sm:px-5 sm:py-2 lg:px-8 lg:py-3 text-[12px] sm:text-[13px] lg:text-[14px]  rounded-lg bg-white text-black hover:bg-gray-200 flex items-center gap-2'>
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="24"

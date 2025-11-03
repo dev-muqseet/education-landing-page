@@ -59,11 +59,11 @@ function Contact() {
   };
 
   return (
-    <div className="bg-black text-white pt-1 p-3" id="contact">
+    <div className="bg-black text-white pt-1 p-1" id="contact">
       <div className="from border-t-1 border-neutral-700 max-w-7xl mx-auto mt-30">
-        <div className="text-center mt-25">
+        <div className="text-center mt-25 p-2">
           <h1 className='text-5xl font-bold'>Get in touch</h1>
-          <p className='max-w-210 m-auto mt-7 text-[#a3a3a3] text-2xl'>We'd love to hear from you. Whether you have a question about our courses, partnerships, or anything else, our team is ready to answer all your questions.</p>
+          <p className='max-w-210 m-auto mt-7 text-[#a3a3a3] text-[19px] lg:text-2xl'>We'd love to hear from you. Whether you have a question about our courses, partnerships, or anything else, our team is ready to answer all your questions.</p>
         </div>
 
 
@@ -233,7 +233,7 @@ function Contact() {
               </div>
             </div>
 
-            <div className="flex gap-5 mt-10">
+            <div className="flex gap-5 ">
               <div>
                 <p className="bg-[#1a1919] text-white p-3 border border-neutral-800  rounded-lg mb-5">
                   <svg
@@ -268,8 +268,8 @@ function Contact() {
       </div>
 
 
-      <div className="min-h-screen bg-black flex flex-col items-center justify-center p-6">
-        <h2 className="text-white text-5xl font-semibold mb-6 text-center">
+      <div className="min-h-screen bg-black flex flex-col items-center justify-center p-3 mt-10 ">
+        <h2 className="text-white text-4xl lg:text-5xl font-semibold mb-1 lg:mb-4 text-center">
           Frequently Asked Questions
         </h2>
 
@@ -279,13 +279,13 @@ function Contact() {
             return (
               <div
                 key={i}
-                className="bg-[#0c0c0c] hover:bg-[#161616] border border-neutral-800 rounded-xl lg:text-[18px] [@media(max-width:450px)]:text-[13px] overflow-hidden shadow-md "
+                className="bg-[#0c0c0c] hover:bg-[#161616] border border-neutral-800 rounded-xl lg:text-[18px]  [@media(max-width:450px)]:text-[13px] overflow-hidden shadow-md "
               >
                 <button
                   onClick={() => toggle(i)}
-                  className="flex items-center justify-between w-full pt-8 p-5   "
+                  className="flex items-start justify-between w-full pt-8 p-4   "
                 >
-                  <span className="loading-none">{item.q}</span>
+                  <span className="loading-none text-left ">{item.q}</span>
                   <svg
                     className={`w-5 h-5 text-white transition-transform duration-200 ${isOpen ? "rotate-180" : "rotate-0 "
                       }`}
@@ -304,7 +304,7 @@ function Contact() {
                 </button>
 
                 <div
-                  className={`pl-8 pb-3 max-w-180 text-gray-300 text-sm leading-relaxed transition-all duration-300 ease-in-out ${isOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
+                  className={`pl-5 pr-2 pb-3 max-w-180 text-gray-300 text-sm leading-relaxed transition-all duration-300 ease-in-out ${isOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
                     } overflow-hidden`}
                 >
                   {item.a}

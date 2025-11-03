@@ -2,17 +2,17 @@ import React from "react";
 
 function Contact() {
   return (
-    <div className="bg-black text-white pt-1  p-3">
+    <div className="bg-black text-white pt-1 ">
       <div className="form text-center mt-30 border-t-1 border-neutral-800  max-w-7xl m-auto  ">
         <h1 className='text-4xl font-bold mt-30'>From the Blog </h1>
-        <p className='text-[#a3a3a3] text-[19px] mt-3 max-w-150 m-auto'>Insights, articles, and stories from our team of experts on learning, career development, and technology.</p>
+        <p className='text-[#a3a3a3] text-[19px] mt-3 max-w-150 m-auto p-2'>Insights, articles, and stories from our team of experts on learning, career development, and technology.</p>
       </div>
 
-      <div className="grid  sm:grid-cols-1 lg:grid-cols-3 max-w-7xl mx-auto p-5 gap-8 sm:px-35 lg:px-0">
+      <div className="grid sm:grid-cols-1 lg:grid-cols-3 max-w-7xl mx-auto p-4 gap-8 sm:px-35 lg:px-0">
 
-        <div className="border border-neutral-800 hover:border-neutral-700 rounded-lg mt-10 transition p-2">
-          <div className="flex justify-center p-5">
-            <img src="img1.jpg" alt="Post" className="rounded-lg w-full object-cover" />
+        <div className="border border-neutral-800 hover:border-neutral-700 rounded-lg mt-10 transition p-4 lg:p-3">
+          <div className="flex justify-center p-3">
+            <img src="potfolio.avif" alt="Post" className="rounded-lg w-full object-cover" />
           </div>
 
           <div className="px-5 flex items-center gap-3">
@@ -33,7 +33,7 @@ function Contact() {
               <rect width="18" height="18" x="3" y="4" rx="2" />
               <path d="M3 10h18" />
             </svg> Oct 29, 2023</span>
-            <span className="bg-[#101010] hover:bg-[#181818] px-4 py-1 rounded-3xl text-xs font-medium">
+            <span className="bg-[#101010] hover:bg-[#181818] px-4 py-1 rounded-3xl text-xs font-bold">
               Productivity
             </span>
           </div>
@@ -80,7 +80,7 @@ function Contact() {
               <rect width="18" height="18" x="3" y="4" rx="2" />
               <path d="M3 10h18" />
             </svg> Oct 22, 2023</span>
-            <span className="bg-[#101010] hover:bg-[#181818] px-4 py-1 rounded-3xl text-xs font-medium">
+            <span className="bg-[#101010] hover:bg-[#181818] px-4 py-1 rounded-3xl text-xs font-bold">
               Productivity
             </span>
           </div>
@@ -106,7 +106,7 @@ function Contact() {
 
         <div className="border border-neutral-800 hover:border-neutral-700 rounded-lg mt-10 transition p-2">
           <div className="flex justify-center p-5">
-            <img src="img1.jpg" alt="Post" className="rounded-lg w-full object-cover" />
+            <img src="AI.jpg" alt="Post" className="rounded-lg w-full object-cover" />
           </div>
 
           <div className="px-5 flex items-center gap-3">
@@ -127,7 +127,7 @@ function Contact() {
               <rect width="18" height="18" x="3" y="4" rx="2" />
               <path d="M3 10h18" />
             </svg> Oct 26, 2023</span>
-            <span className="bg-[#101010] hover:bg-[#181818] px-4 py-1 rounded-3xl text-xs font-medium">
+            <span className="bg-[#101010] hover:bg-[#181818] px-4 py-1 rounded-3xl text-xs font-bold">
               Productivity
             </span>
           </div>

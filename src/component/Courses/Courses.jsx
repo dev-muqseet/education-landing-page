@@ -72,7 +72,7 @@ const courses = [
     lessons: "36 lessons",
     price: 9999,
     level: "All level",
-    img: "full.webp",
+    img: "stack.avif",
   },
   {
     title: "The Complete SQL",
@@ -119,7 +119,7 @@ Please share more details about this course.`;
         </div>
       </div>
 
-      <div className="bg-black min-h-screen max-w-7xl mx-auto mt-20 p-5">
+      <div className="bg-black min-h-screen max-w-7xl mx-auto mt-20 p-4">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-15">
           {courses.map((course, i) => (
             <div
